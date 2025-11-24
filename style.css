@@ -1,0 +1,102 @@
+body{
+    height: 100vh;
+   background-color: rgb(190, 246, 234);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.con{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    width: 25%;
+    padding: 30px;
+    background-color: aliceblue;
+    border: 1px solid rgb(43, 146, 201);
+    border-radius: 75px;
+    height: 200px;
+    transition: transform;
+    transition-duration: 0.5s;
+}
+
+.con:hover{
+    transform: scale(1.25);
+    box-shadow: 2px 2px 5px rgb(22, 131, 95);
+}
+
+#add{
+    border-radius: 100px;
+    height: 50px;
+    width: 50px;
+    font-size: 200%;
+    font-weight: 70;
+    background-color: rgb(127, 146, 140);
+    border: 1px solid white;
+    color: rgb(25, 207, 220);
+    transition: opacity;
+}
+
+#dec{
+    border-radius: 100px;
+    height: 50px;
+    width: 50px;
+    font-size: 200%;
+    font-weight: 70;
+    background-color: aquamarine;
+    border: 1px solid white;
+    color: rgb(25, 207, 220);
+    transition: opacity;
+    text-align: center;
+}
+
+#add:hover{
+    opacity: 0.85;
+    background-color: rgb(71, 149, 123);
+    color: aliceblue;
+    box-shadow: 2px 2px 5px rgb(7, 94, 94);
+    transform: scale(1.05);
+}
+
+#dec:hover{
+    opacity: 0.85;
+    background-color: rgb(71, 149, 123);
+    color: aliceblue;
+    box-shadow: 2px 2px 5px rgb(7, 94, 94);
+    transform: scale(1.05);
+}
+
+#add:active{
+    color: black;
+    transform: scale(1);
+}
+
+#dec:active{
+    color: black;
+    transform: scale(1);
+}
+
+#reset{
+    font-weight: 70;
+    background-color: aquamarine;
+    border: 1px solid white;
+    color: rgb(25, 207, 220);
+    position: relative;
+    bottom: 10px;
+    border-radius: 7px;
+}
+
+#reset:hover{
+     opacity: 0.85;
+    background-color: rgb(71, 149, 123);
+    color: aliceblue;
+    box-shadow: 2px 2px 5px rgb(7, 94, 94);
+    transform: scale(1.05);
+}
+
+#reset:active{
+    color: black;
+    transform: scale(1);
+}

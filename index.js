@@ -15,3 +15,4 @@ document.getElementById("reset").onclick = function(){
     document.getElementById("p").innerHTML=0;
 }
 console.log(`Hello`);
+console.log(`"+" increments the count by 1`);
